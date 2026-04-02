@@ -6,16 +6,49 @@
     <title>Se a senha esqueceu o problema é seu!</title>
 </head>
 <body>
-    <div id="caixa-texto">
-        <h2>Login</h2>
-        <p>Seja bem-vindo(a) novamente. Faça seu login para acessar sua conta</p>
-        
-        <input type="text" type="email" required id="ilogin" name="login" placeholder="Seu e-mail" maxlength="30">
-        <label for="ilogin">Login</label>
-        <input type="text" type="password" required id="ipassword" name="senha" placeholder="Sua senha" maxlength="30">
-        <label for="ipassword">Senha</label>
-        <input type="submit" value="entrar" style="background-color: cornflowerblue;">
-        <input type="submit" value="esqueci a senha" style="background-color: cornflowerblue;">
-    </div>
+    <style>
+        body{
+        background-color: rgb(114, 122, 190);
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+        text-align: center;
+        margin: auto;
+        }
+        .card{
+            margin-top: 30px;
+            width: 400px;
+            background-color: aliceblue;
+            border-radius: 20px;
+            margin: auto;
+            padding: 40px;
+        }
+        .card-img-top{
+            width: 400px;
+        margin: auto;
+        border-radius: 20px;
+        }
+
+        .btn {
+    display: block;
+    width: 80px;
+    margin: 10px auto;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    background-color: cornflowerblue;
+    color: white;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: royalblue;
+}
+    </style>
+    <div class="card" style="margin-top: 20px;">
+  <img src="https://i.pinimg.com/736x/52/cf/9c/52cf9c98de0efa28de85cc6a613b4a56.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <p class="card-text">Você que esqueceu então o problema é seu.</p>
+  </div>
+</div>
+<a href="/index.html" class="btn">Voltar</a>
 </body>
 </html>
